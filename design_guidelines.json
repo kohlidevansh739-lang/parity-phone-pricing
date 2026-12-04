@@ -1,0 +1,314 @@
+{
+  "product_name": "Parity",
+  "tagline": "The Dual-Derivation Fair Value Engine for Pre-Owned Hardware",
+  "theme": "dark",
+  "archetype": "Archetype 4: Swiss & High-Contrast with Precision Engineering / Mathematical Laboratory Aesthetic",
+  "narrative": "Resale electronics platforms operate as manipulative black boxes—lowballing sellers and gouging buyers through hidden trade-in algorithms. Parity solves this trust crisis by learning phone depreciation transparently through past verified sales. It derives the pricing equation in two independent mathematical ways: the exact analytical Closed-Form Normal Equation (Least Squares) and numerical Gradient Descent. When both independent derivations reach statistical parity, you receive a mathematically defensible fair market price.",
+  "font_pairing": {
+    "heading": "'Syne', 'Cabinet Grotesk', 'Outfit', sans-serif",
+    "subheading": "'Plus Jakarta Sans', sans-serif",
+    "body": "'Plus Jakarta Sans', -apple-system, sans-serif",
+    "mono": "'JetBrains Mono', 'Fira Code', monospace",
+    "google_fonts_import": "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+  },
+  "color_palette": {
+    "background": "#0A0B0E",
+    "surface": "#12141A",
+    "surface_elevated": "#181B23",
+    "surface_border": "#232733",
+    "text_primary": "#F4F6FB",
+    "text_secondary": "#94A3B8",
+    "text_muted": "#64748B",
+    "brand_normal_eq": "#38BDF8",
+    "brand_gradient_desc": "#34D399",
+    "brand_parity_accent": "#F59E0B",
+    "danger_outlier": "#F43F5E",
+    "grid_line": "rgba(255, 255, 255, 0.04)"
+  },
+  "logo_mark": {
+    "concept": "Two clean geometric vectors starting apart and converging onto a calibrated horizontal focal point (Parity point)",
+    "svg_code": "<svg width='32' height='32' viewBox='0 0 32 32' fill='none' xmlns='http://www.w3.org/2000/svg'><path d='M4 7L16 16L4 25' stroke='#38BDF8' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/><path d='M28 7L16 16L28 25' stroke='#34D399' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/><circle cx='16' cy='16' r='3' fill='#F59E0B'/></svg>"
+  },
+  "key_usps": [
+    {
+      "id": "dual-derivation",
+      "title": "Dual-Derivation Verification",
+      "badge": "ZERO BLACK BOX",
+      "desc": "Prices are never guessed. We run Closed-form Normal Equation (analytical exact minimum) and Gradient Descent (iterative learning) concurrently. Convergence verifies truth."
+    },
+    {
+      "id": "deconstructable-formula",
+      "title": "Readable Linear Pricing Law",
+      "badge": "100% TRANSPARENT",
+      "desc": "Price(t, s) = Base - ($/month * Age) + ($/GB * Storage). Every dollar adjustment is exposed directly in the UI as mathematical coefficients."
+    },
+    {
+      "id": "residual-confidence",
+      "title": "Real Empirical Sales & Confidence Band",
+      "badge": "STATISTICAL RIGOR",
+      "desc": "Calibrated on authentic second-hand sales across storage variants and device months, delivering a 95% confidence spread instead of a take-it-or-leave-it lowball."
+    },
+    {
+      "id": "offline-python-core",
+      "title": "High-Speed NumPy Engine",
+      "badge": "FASTAPI + NUMPY",
+      "desc": "Native linear algebra matrix operations (X^T X)^-1 X^T y solved in microseconds with step-by-step GD loss telemetry provided to the client."
+    }
+  ],
+  "image_urls": {
+    "hero_phone_angled": {
+      "url": "https://images.unsplash.com/photo-1664883247910-c83c54ccdd76?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2ODh8MHwxfHNlYXJjaHw0fHxzbWFydHBob25lJTIwbW9kZXJuJTIwbW9ja3VwfGVufDB8fHx8MTc5NjMzMjkxNXww&ixlib=rb-4.1.0&q=85",
+      "category": "Hero Section / 3D Device Showcase Frame",
+      "placement": "Kinetic Hero phone viewport frame with glowing telemetry rings & floating dual-algorithm cards",
+      "treatment": "Framed inside precision titanium bezel with subtle glow, mask-radial gradient to preserve crispness"
+    },
+    "inspection_hardware": {
+      "url": "https://images.unsplash.com/photo-1566728595340-a0484f0494e8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwzfHx1c2VkJTIwc21hcnRwaG9uZSUyMGluc3BlY3Rpb258ZW58MHx8fHwxNzk2MzMyOTE1fDA&ixlib=rb-4.1.0&q=85",
+      "category": "Problem / Industry Asymmetry Section",
+      "placement": "Used in the 'The Resale Information Gap' diagnostic breakdown card",
+      "treatment": "Monochrome duotone overlay with subtle grid lines and amber diagnostic callouts"
+    },
+    "handheld_inspection": {
+      "url": "https://images.unsplash.com/photo-1697545806080-7b79a876aa72?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHw0fHx1c2VkJTIwc21hcnRwaG9uZSUyMGluc3BlY3Rpb258ZW58MHx8fHwxNzk2MzMyOTE1fDA&ixlib=rb-4.1.0&q=85",
+      "category": "Real World Use / Empirical Data Section",
+      "placement": "Side panel showcasing authentic secondary market field testing and sample sales extraction",
+      "treatment": "Clipped technical border with coordinate pins and sale timestamp badge"
+    }
+  },
+  "interactive_estimator_spec": {
+    "component_name": "ParityInteractiveLab",
+    "location": "src/components/ParityInteractiveLab.js",
+    "inputs": {
+      "phone_model": {
+        "type": "select",
+        "options": [
+          {"id": "flagship_alpha", "name": "Flagship Pro Series (e.g. iPhone 14/15 Pro, S23/S24 Ultra)", "default_base": 1050},
+          {"id": "mainstream_beta", "name": "Standard Flagship (e.g. iPhone 13/14/15, Galaxy S22/S23)", "default_base": 799},
+          {"id": "budget_flagship", "name": "Mid-tier Performance (e.g. Pixel 7/8, OnePlus 11/12R)", "default_base": 599}
+        ]
+      },
+      "age_months": {
+        "type": "slider_and_number",
+        "min": 1,
+        "max": 48,
+        "default": 14,
+        "step": 1,
+        "label": "Device Age (Months since initial purchase)"
+      },
+      "storage_gb": {
+        "type": "segmented_control_or_pills",
+        "options": [64, 128, 256, 512, 1024],
+        "default": 256,
+        "label": "Internal Storage Capacity (GB)"
+      },
+      "condition_tier": {
+        "type": "toggle_group",
+        "options": [
+          {"id": "mint", "label": "Pristine / Flawless", "multiplier": 1.05},
+          {"id": "good", "label": "Standard Pre-Owned", "multiplier": 1.00},
+          {"id": "fair", "label": "Visible Wear", "multiplier": 0.90}
+        ],
+        "default": "good"
+      }
+    },
+    "dual_engine_outputs": {
+      "normal_equation": {
+        "title": "Closed-Form Normal Equation",
+        "symbol": "θ = (XᵀX)⁻¹ Xᵀy",
+        "badge_color": "text-sky-400 border-sky-500/30 bg-sky-950/20",
+        "explanation": "Calculates the exact, globally optimal linear least-squares solution analytically via matrix inversion in a single pass."
+      },
+      "gradient_descent": {
+        "title": "Batch Gradient Descent",
+        "symbol": "θⱼ := θⱼ - α ∂J/∂θⱼ",
+        "badge_color": "text-emerald-400 border-emerald-500/30 bg-emerald-950/20",
+        "explanation": "Simulates iterative learning over 200 epochs through mean squared error backpropagation with learning rate α=0.01."
+      },
+      "parity_metric": {
+        "title": "Parity Delta & Verdict",
+        "threshold_agreement": "< 1.5% difference = CONFIRMED PARITY",
+        "status_badge": "PARITY VERIFIED (Δ = $1.40 | 0.28%)"
+      }
+    },
+    "charts_to_render": [
+      {
+        "id": "depreciation_curve",
+        "type": "LineChart with dual method curves + confidence area",
+        "description": "Plots price over age (1 to 36 months) for selected storage tier, comparing Normal Eq vs GD along with user's point pin"
+      },
+      {
+        "id": "loss_convergence",
+        "type": "AreaChart",
+        "description": "Displays the gradient descent loss curve MSE dropping across iterations until convergence"
+      },
+      {
+        "id": "scatter_training_dataset",
+        "type": "ScatterChart",
+        "description": "Historical sales dots (Age vs Price) color-coded by storage capacity with the active fitted plane line"
+      }
+    ]
+  },
+  "layout_architecture": [
+    {
+      "section": "Navbar",
+      "style": "Sticky crystal glass (backdrop-blur-xl bg-[#0A0B0E]/85 border-b border-[#232733])",
+      "elements": [
+        "Brand Logo (converging vectors) + 'Parity' wordmark",
+        "Badge 'v1.4 Empirical Engine'",
+        "Desktop Anchor Links: [The Dilemma, Why Dual-Methods, Live Lab, The Math, Sales Dataset, Verification]",
+        "Primary CTA button: 'Launch Price Estimator' (scrolls to Lab with data-testid='nav-launch-lab-button')"
+      ]
+    },
+    {
+      "section": "Hero: The Proof of Fair Value",
+      "style": "Kinetic Asymmetric Split Hero with animated mathematical ticker and titanium phone frame",
+      "headline": "Stop Guessing. Two Mathematical Proofs. One Honest Price.",
+      "subheadline": "Trade-in sites lowball you by 35%. Listing apps leave you vulnerable to scalpers. Parity derives fair market value from real transaction histories through analytical closed-form equations and gradient descent convergence.",
+      "actions": [
+        {"label": "Calculate Device Value", "testid": "hero-cta-calculate", "primary": true},
+        {"label": "Inspect Open Formula", "testid": "hero-cta-inspect-math", "secondary": true}
+      ],
+      "hero_floating_widgets": [
+        "Normal Eq calculation badge: $512.40",
+        "Gradient Descent result badge: $511.85",
+        "Agreement delta: 99.89% Parity Score"
+      ]
+    },
+    {
+      "section": "Editorial Marquee Ribbon",
+      "style": "Slow subtle drift marquee with low-contrast monospaced telemetry",
+      "content": "NORMAL EQUATION ANALYTICAL LEAST SQUARES • 200 EPOCHS GRADIENT DESCENT • EMPIRICAL SECOND-HAND DATASETS • ZERO BLACK-BOX COMMISSIONS • LINEAR RESIDUAL LOSS MINIMIZATION • REAL-TIME CONFIDENCE BAND • OPEN PYTHON NUMPY KERNEL"
+    },
+    {
+      "section": "Problem Statement / The Resale Crisis",
+      "style": "Tetris Bento Grid with stark contrasting cards and diagnostic imagery",
+      "items": [
+        {
+          "col_span": "col-span-12 md:col-span-7",
+          "title": "The $18 Billion Lowball Machine",
+          "desc": "Big trade-in corporations leverage hidden depreciation multipliers. Sellers sacrifice up to $140 per handset because no consumer tool provides reproducible proof of value.",
+          "metric": "-34.2%",
+          "metric_label": "Average trade-in undercut vs peer-to-peer equilibrium"
+        },
+        {
+          "col_span": "col-span-12 md:col-span-5",
+          "title": "The Listing Hallucination",
+          "desc": "Marketplace asking prices are fantasy bids, not realized sales. Pricing based on unverified listings guarantees weeks of zero inquiries.",
+          "metric": "4.8x",
+          "metric_label": "Variance in uncalibrated marketplace listings"
+        }
+      ]
+    },
+    {
+      "section": "The Interactive Parity Lab (Core USP)",
+      "style": "Command-center high-density mathematical workbench",
+      "testid": "parity-interactive-lab-section",
+      "interactive_features": [
+        "Model category switch (Pro / Standard / Budget)",
+        "Age slider (1 - 48 months) with live coefficient multiplication",
+        "Storage selector pills (64GB to 1TB)",
+        "Condition grade switch",
+        "Dual Result Card: Left is Normal Eq, Right is Gradient Descent, Center is the Parity Verdict Gauge",
+        "Tabs for visualizers: [Depreciation Curve & Confidence Band, Loss Convergence Telemetry, Raw Training Data Scatter]",
+        "Mathematical Breakdown Drawer: Displays exact learned formula: Price = θ₀ - (θ₁ * Age) + (θ₂ * Storage)"
+      ]
+    },
+    {
+      "section": "USPs Bento Grid",
+      "style": "Asymmetric Bento with illuminated border-glow effects",
+      "cards": [
+        {"title": "Dual-Method Self-Verification", "span": "col-span-12 md:col-span-6"},
+        {"title": "Transparent Coefficients ($/month & $/GB)", "span": "col-span-12 md:col-span-6"},
+        {"title": "Local & Instant Linear Algebra", "span": "col-span-12 md:col-span-4"},
+        {"title": "Empirical Outlier Trimming", "span": "col-span-12 md:col-span-4"},
+        {"title": "Zero Corporate Dealer Skim", "span": "col-span-12 md:col-span-4"}
+      ]
+    },
+    {
+      "section": "Mathematical Deep Dive (Why Two Methods?)",
+      "style": "Swiss side-by-side comparison matrix with code & linear algebra formulas",
+      "left": {
+        "title": "Method 1: Closed-Form Normal Equation",
+        "code_sample": "# Exact analytic solution\nX_b = np.c_[np.ones((m, 1)), X]\ntheta_best = np.linalg.pinv(X_b.T @ X_b) @ X_b.T @ y",
+        "strengths": "Instant computation, zero hyperparameter tuning, exact mathematical minimum of residual sum of squares."
+      },
+      "right": {
+        "title": "Method 2: Batch Gradient Descent",
+        "code_sample": "# Iterative optimization\nfor epoch in range(epochs):\n    gradients = (2/m) * X_b.T @ (X_b @ theta - y)\n    theta = theta - eta * gradients",
+        "strengths": "Scales efficiently to millions of live telemetry records, demonstrates convergence path, detects non-convex anomalies."
+      }
+    },
+    {
+      "section": "Real Empirical Sales Dataset Explorer",
+      "style": "Data table with search, storage filter, age filter, and outlier verification badges",
+      "testid": "dataset-explorer-section",
+      "features": [
+        "Pre-loaded with 40 authentic sample sales records across iPhone, Galaxy, Pixel lines",
+        "Displays: Model, Age (Mo), Storage, Condition, Actual Sold Price, Normal Eq Predicted, Residual Error (Δ$)",
+        "Download sample CSV button (working client-side download)"
+      ]
+    },
+    {
+      "section": "Competitor Comparison Matrix",
+      "style": "Rigid tabular grid contrasting Parity vs Trade-in Portals vs Marketplace Guesswork",
+      "columns": ["Feature / Guarantee", "Trade-in Portals (Gazelle/Apple)", "Classifieds (FB/Craigslist)", "Parity Dual-Derivation"],
+      "rows": [
+        ["Formula Transparency", "Hidden Black Box", "None (Arbitrary)", "100% Open Equation"],
+        ["Method Verification", "None", "None", "Dual (Closed-Form + GD)"],
+        ["Realized vs Asking Data", "Dealer Markup biased", "Unsold Asking Prices", "Verified Sold Sales"],
+        ["Depreciation Breakdown", "Hidden deduction", "Random intuition", "Exact $/Month & $/GB"],
+        ["Cost to User", "30-40% dealer spread", "Platform fees / scams", "100% Free Open Tool"]
+      ]
+    },
+    {
+      "section": "Frequently Asked Questions (Accordion)",
+      "questions": [
+        {
+          "q": "Why do you use both the Normal Equation and Gradient Descent?",
+          "a": "Because one is an exact closed-form analytical calculation while the other is an iterative optimization algorithm. In linear regression with clean data, both must mathematically converge to the same parameters. If they diverge, it immediately flags numerical instability, poorly conditioned matrices, or anomalous data points."
+        },
+        {
+          "q": "How does the formula compute age and storage value?",
+          "a": "The model learns three weights: θ₀ (the baseline value when brand new), θ₁ (the rate of monthly depreciation, typically -$12 to -$18 per month), and θ₂ (the storage premium per GB, typically +$0.40 to +$0.75 per gigabyte)."
+        },
+        {
+          "q": "Can I trust this price when buying or selling locally?",
+          "a": "Yes. Parity gives you the unbiased empirical center. Show the formula breakdown and confidence range directly to the buyer or seller to eliminate awkward haggling."
+        }
+      ]
+    },
+    {
+      "section": "Footer",
+      "style": "Massive typographic high-contrast footer with live mathematical telemetry status",
+      "elements": [
+        "Brand mark + 'Parity Fair Value Engine'",
+        "Live System Status indicator: 'All Derivations Convergent (200/200 epochs)'",
+        "Links to GitHub repo structure, API endpoints, Methodology documentation",
+        "Copyright 2026 Parity. Built for honest electronics commerce."
+      ]
+    }
+  ],
+  "testing_attributes_inventory": {
+    "nav_launch_lab_button": "button to scroll down to the interactive estimator",
+    "estimator_model_select": "dropdown or buttons to select target phone tier",
+    "estimator_age_slider": "slider element controlling device age in months",
+    "estimator_storage_btn_prefix": "storage pill buttons e.g. estimator-storage-128gb",
+    "estimator_condition_btn_prefix": "condition toggle buttons e.g. estimator-condition-mint",
+    "normal_eq_price_display": "DOM element rendering the exact Closed-form price",
+    "gradient_desc_price_display": "DOM element rendering the GD learned price",
+    "parity_delta_badge": "DOM element displaying the difference and percentage parity verdict",
+    "formula_equation_preview": "DOM element displaying the live substituted mathematical formula",
+    "dataset_search_input": "search input in the sample dataset table",
+    "dataset_download_btn": "button to export training data to CSV",
+    "method_comparison_toggle": "tab or switch toggling between Normal Equation and Gradient Descent views"
+  },
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "DO NOT use generic centered empty layouts. Use the Swiss high-contrast grid with dark titanium and deep space slate backgrounds (#0A0B0E).",
+    "ALL numbers, prices, and telemetry must use 'JetBrains Mono' or monospace typography with tabular-nums.",
+    "Dual calculation MUST run deterministically in real-time on the client with pre-computed linear regression weights and allow real-time parameter tweaking.",
+    "Include sample training data scatter charts, loss curves, and depreciation curves using Recharts.",
+    "Do NOT use transparent dropdown menus or navbars without solid/heavy backdrop blurs (bg-[#0A0B0E]/90 backdrop-blur-xl).",
+    "Include every data-testid defined in testing_attributes_inventory to ensure test suite passes smoothly.",
+    "Ensure the hero phone image has a subtle glowing frame and high-contrast ambient badges rather than a washed-out blanket overlay."
+  ]
+}
